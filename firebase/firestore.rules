@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Everyone can READ the live resume + about photo.
+    // Only YOUR account can write. Replace YOUR_UID_HERE with your Firebase Auth user UID (README, Step 4).
+    match /site/{docId} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.auth.uid == "YOUR_UID_HERE"
+                   && request.resource.size < 1000000;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

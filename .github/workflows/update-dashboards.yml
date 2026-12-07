@@ -1,0 +1,24 @@
+# Keeps data/dashboards.json in sync with your Tableau Public profile (runs daily + whenever you click "Run workflow").
+name: Update dashboards from Tableau Public
+on:
+  schedule: [{ cron: "17 6 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch workbooks
+        env:
+          PROFILE: saloni.nathani      # <- your Tableau Public username
+        run: |
+          curl -fsSL "https://public.tableau.com/public/apis/workbooks?profileName=${PROFILE}&start=0&count=50&visibility=NON_HIDDEN" -o raw.json
+          jq --arg p "$PROFILE" '{updated:(now|todate), profile:$p, items:[.contents[] | select(.showInProfile != false) | {title, description:(.description // ""), workbook:.workbookRepoUrl, sheet:((.defaultViewRepoUrl // "") | split("/sheets/") | (.[1] // "")), views:(.viewCount // 0)} | .url=("https://public.tableau.com/app/profile/"+$p+"/viz/"+.workbook+"/"+.sheet) | .thumb=("https://public.tableau.com/static/images/"+(.workbook[0:2])+"/"+.workbook+"/"+.sheet+"/1.png")]}' raw.json > data/dashboards.json
+          rm raw.json
+      - name: Commit if changed
+        run: |
+          git config user.name "portfolio-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/dashboards.json
+          git diff --staged --quiet || (git commit -m "Update dashboards from Tableau Public" && git push)
