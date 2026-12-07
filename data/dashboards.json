@@ -1,1 +1,42 @@
-{"updated":"","profile":"saloni.nathani","items":[]}
+{
+  "updated": "2026-12-07T21:00:44Z",
+  "profile": "saloni.nathani",
+  "items": [
+    {
+      "title": "NetPulse - Global Infrastructure Intelligence",
+      "description": "",
+      "workbook": "NetPulse-GlobalInfrastructureIntelligence",
+      "sheet": "NetPulseOverview",
+      "views": 28,
+      "url": "https://public.tableau.com/app/profile/saloni.nathani/viz/NetPulse-GlobalInfrastructureIntelligence/NetPulseOverview",
+      "thumb": "https://public.tableau.com/static/images/Ne/NetPulse-GlobalInfrastructureIntelligence/NetPulseOverview/1.png"
+    },
+    {
+      "title": "Airline Operations Control Center",
+      "description": "",
+      "workbook": "AirlineOperationsControlCenter",
+      "sheet": "Dashboard1",
+      "views": 95,
+      "url": "https://public.tableau.com/app/profile/saloni.nathani/viz/AirlineOperationsControlCenter/Dashboard1",
+      "thumb": "https://public.tableau.com/static/images/Ai/AirlineOperationsControlCenter/Dashboard1/1.png"
+    },
+    {
+      "title": "SaaS Customer Churn & Revenue Retention Dashboard",
+      "description": "",
+      "workbook": "SaaSCustomerChurnRevenueRetentionDashboard",
+      "sheet": "CustomerOverview",
+      "views": 62,
+      "url": "https://public.tableau.com/app/profile/saloni.nathani/viz/SaaSCustomerChurnRevenueRetentionDashboard/CustomerOverview",
+      "thumb": "https://public.tableau.com/static/images/Sa/SaaSCustomerChurnRevenueRetentionDashboard/CustomerOverview/1.png"
+    },
+    {
+      "title": "E-Commerce Pricing Strategy Analysis",
+      "description": "",
+      "workbook": "E-CommercePricingStrategyAnalysis",
+      "sheet": "Dashboard1",
+      "views": 83,
+      "url": "https://public.tableau.com/app/profile/saloni.nathani/viz/E-CommercePricingStrategyAnalysis/Dashboard1",
+      "thumb": "https://public.tableau.com/static/images/E-/E-CommercePricingStrategyAnalysis/Dashboard1/1.png"
+    }
+  ]
+}
