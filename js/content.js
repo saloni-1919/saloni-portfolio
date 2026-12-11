@@ -8,7 +8,7 @@ window.SITE = {
 
   stats: [
     { n: 4.0, d: 1, label: "GPA · MS in Information Systems" },
-    { n: 3, d: 0, label: "Roles in software & mentoring" },
+    { n: 15, d: 0, label: "Professional Credentials" },
     { n: 3, d: 0, label: "Research publications" }
   ],
 
@@ -54,20 +54,32 @@ window.SITE = {
   /* Optional per-repo overrides for the projects page:  "repo-name": { genre, title, text, tags:[], icon, hide:true } */
   repoOverrides: {},
   hideForks: true,
-
+  
   experience: [
-    { role: "Software Developer", org: "Kappium, LLC", dates: "Sep 2026 – Present",
-      points: ["Designed scalable Python backends that automate data workflows for high-volume processing.",
-               "Built ingestion pipelines across multiple REST APIs, turning business requirements into automated extraction.",
-               "Automated repetitive ETL workflows and refactored Python to cut processing latency and improve reliability."] },
-    { role: "Software Developer", org: "Tekhnologia Innovations India Pvt. Ltd.", dates: "Jul 2023 – Dec 2024",
-      points: ["Enhanced Python modules in production, resolving data-processing bottlenecks.",
-               "Monitored logs and tested rigorously to fix runtime errors and keep data consistent.",
-               "Documented edge cases and defect fixes, standardising error handling to reduce repeat failures."] },
-    { role: "Technical Mentor", org: "Kalvium", dates: "Feb 2024 – May 2024",
-      points: ["Mentored students building programming and ML applications.",
-               "Ran sessions on problem solving, data flow and practical implementation.",
-               "Helped learners turn theory into working software."] }
+    {
+      role: "Data Analyst", org: "Kappium, LLC", dates: "Sep 2026 – Present",
+      points: [
+        "Lead statistical, trend, and forecasting analysis using Python, SQL, and Excel to evaluate business performance and support strategic planning.",
+        "Translate business requirements into measurable KPIs and develop interactive dashboards using Power BI and Tableau to communicate actionable insights.",
+        "Improve data quality and reporting efficiency through data validation, discrepancy analysis, and automation using Python, Pandas, and NumPy."
+      ]
+    },
+    {
+      role: "Software Developer", org: "Tekhnologia Innovations India Pvt. Ltd.", dates: "Jul 2023 – Dec 2024",
+      points: [
+        "Enhanced Python modules in production, resolving data-processing bottlenecks.",
+        "Monitored logs and tested rigorously to fix runtime errors and keep data consistent.",
+        "Documented edge cases and defect fixes, standardising error handling to reduce repeat failures."
+      ]
+    },
+    {
+      role: "Technical Mentor", org: "Kalvium", dates: "Feb 2024 – May 2024",
+      points: [
+        "Mentored students building programming and ML applications.",
+        "Ran sessions on problem solving, data flow and practical implementation.",
+        "Helped learners turn theory into working software."
+      ]
+    }
   ],
 
   /* d = devicon name (colour logo from CDN), e = emoji fallback / concept icon */
@@ -83,9 +95,27 @@ window.SITE = {
 
   tableauProfile: "saloni.nathani",
   dashboards: [
-    { title: "SaaS Customer Churn & Revenue Retention", desc: "Explore churn behaviour, customers and recurring revenue.", viz: "bars", match: "churn", url: "" },
-    { title: "Airline Operations Control Center", desc: "Operational reporting and airline performance insights.", viz: "ring", match: "airline", url: "" },
-    { title: "E-Commerce Pricing Strategy Analysis", desc: "Pricing patterns and business decision support.", viz: "line", match: "pricing", url: "" }
+    {
+      title: "SaaS Customer Churn & Revenue Retention",
+      desc: "Explore churn behaviour, customers and recurring revenue.",
+      viz: "bars",
+      match: "churn",
+      url: "https://public.tableau.com/app/profile/saloni.nathani/viz/SaaSCustomerChurnRevenueRetentionDashboard/CustomerOverview"
+    },
+    {
+      title: "NetPulse — Global Infrastructure Intelligence",
+      desc: "Explore global submarine cable networks, infrastructure distribution and connectivity trends.",
+      viz: "line",
+      match: "netpulse",
+      url: "https://public.tableau.com/app/profile/saloni.nathani/viz/NetPulse-GlobalInfrastructureIntelligence/NetPulseOverview"
+    },
+    {
+      title: "Airline Operations Control Center",
+      desc: "Operational reporting and airline performance insights.",
+      viz: "ring",
+      match: "airline",
+      url: "https://public.tableau.com/app/profile/saloni.nathani/viz/AirlineOperationsControlCenter/Dashboard1"
+    }
   ],   // Home shows these three. The "More dashboards" page lists EVERYTHING on your Tableau Public profile automatically.
 
   /* ===== The hiring story (shown after Achievements on home + About page). Images keep their natural proportions. ===== */
@@ -163,12 +193,11 @@ window.SITE = {
   ],
 
   aboutSummary: [
-    "I'm a software developer who loves the unglamorous middle of data work — ingestion, validation, ETL, latency, and the logs nobody reads until something breaks.",
-    "At Kappium I design Python backends that automate data workflows and pull from multiple REST APIs. Before that, I hardened production pipelines at Tekhnologia Innovations, documenting edge cases so the same failure never happens twice.",
-    "Alongside my day job I train reinforcement-learning agents, build NLP APIs, publish research on Python data pipelines and mentor new programmers. I completed my MS in Information Systems at Pace University with a 4.0 GPA and the Scholar Award 2026, after a B.Tech in Computer Science where I was an ADT Talk finalist.",
-    "What drives me: turning messy, high-volume data into systems people can trust — and learning something new every day to build them better."
+    "I'm a data analyst with a software development background who enjoys turning complex data into meaningful insights, solving business problems, and building reliable analytical solutions.",
+
+    "At Kappium, I leverage Python, SQL, and Excel to analyze business performance, identify trends, forecast outcomes, and develop interactive dashboards using Power BI and Tableau. Previously, at Tekhnologia Innovations, I optimized Python modules, resolved data-processing bottlenecks, and improved the reliability of production systems."
   ],
-  facts: [["Based in", "Jersey City, NJ"], ["Role", "Software Developer · Data & AI"], ["Education", "MS, Pace University"], ["Recognition", "Scholar Award 2026"]],
+  facts: [["Based in", "Jersey City, NJ"], ["Role", "Data Analyst · Software & AI"], ["Education", "MS, Pace University"], ["Recognition", "Scholar Award 2026"]],
 
   defaultResume: "assets/resume/Saloni_Nathani_CV.pdf",
   defaultPhoto: "assets/images/about-default.jpg"
